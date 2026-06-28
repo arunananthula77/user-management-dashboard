@@ -1,0 +1,37 @@
+.filter-popup {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 420px;
+  animation: slideUp 0.2s ease;
+}
+.filter-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 20px 14px;
+  border-bottom: 1px solid var(--border);
+}
+.filter-header h3 { font-size: 16px; font-weight: 600; }
+.filter-close {
+  background: none; border: none; cursor: pointer;
+  color: var(--text-muted); font-size: 16px; padding: 4px 8px;
+  border-radius: var(--radius);
+}
+.filter-close:hover { background: var(--bg); color: var(--text); }
+.filter-body { padding: 16px 20px; display: flex; flex-direction: column; gap: 14px; }
+.filter-field { display: flex; flex-direction: column; gap: 6px; }
+.filter-field label { font-size: 13px; font-weight: 500; color: var(--text-muted); }
+.filter-field input, .filter-field select {
+  padding: 8px 12px; border: 1.5px solid var(--border);
+  border-radius: var(--radius); font-size: 14px; outline: none;
+  transition: border-color 0.15s;
+}
+.filter-field input:focus, .filter-field select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+.filter-footer {
+  padding: 14px 20px;
+  border-top: 1px solid var(--border);
+  display: flex; justify-content: flex-end; gap: 10px;
+}
